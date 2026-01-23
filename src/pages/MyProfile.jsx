@@ -3,9 +3,9 @@ import {assets} from '../assets/assets'
 
 const MyProfile = () => {
   const [userData, setUserData] = useState({
-    name: "Edward Vincent",
+    name: "CHANDAN PANDIT",
     image:assets.profile_pic,
-    email: 'richardjameswap@gmail.com',
+    email: 'chandanpandit@gmail.com',
     phone:'+1 123 456 7890',
     address:{
       line1:"Nariman Point/ Marine Lines",
